@@ -1,0 +1,21 @@
+{
+	"name": "LS_DataBricks",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureDatabricks",
+		"typeProperties": {
+			"domain": "https://adb-7405614134875823.3.azuredatabricks.net",
+			"accessToken": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "KV_LS",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "datbrickskey",
+				"secretVersion": "6841c6d2e5c14bc587e6b4d84fb08adc"
+			},
+			"existingClusterId": "1221-151008-ya3nuppe"
+		}
+	}
+}

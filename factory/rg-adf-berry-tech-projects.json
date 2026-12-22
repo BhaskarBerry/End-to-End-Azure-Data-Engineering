@@ -1,0 +1,16 @@
+{
+	"name": "rg-adf-berry-tech-projects",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "6a8154d2-08ef-4c20-9e92-1d3b80d24528",
+		"tenantId": "66e25549-e300-478c-8554-32cf70e24854"
+	}
+}

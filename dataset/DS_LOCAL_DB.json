@@ -1,0 +1,13 @@
+{
+	"name": "DS_LOCAL_DB",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_ADV_DB",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "SqlServerTable",
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

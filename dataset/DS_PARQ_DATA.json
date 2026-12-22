@@ -1,0 +1,36 @@
+{
+	"name": "DS_PARQ_DATA",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_AZURE_DLS",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"P_SchemaName": {
+				"type": "string"
+			},
+			"P_TableName": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": {
+					"value": "@concat(dataset().P_TableName,'.parquet')",
+					"type": "Expression"
+				},
+				"folderPath": {
+					"value": "@concat(dataset().P_SchemaName,'/',dataset().P_TableName)",
+					"type": "Expression"
+				},
+				"fileSystem": "bronze"
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
