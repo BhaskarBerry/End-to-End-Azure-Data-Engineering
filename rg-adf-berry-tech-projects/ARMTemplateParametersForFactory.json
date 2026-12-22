@@ -1,0 +1,30 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "rg-adf-berry-tech-projects"
+		},
+		"LS_AZURE_DLS_accountKey": {
+			"value": ""
+		},
+		"KV_LS_properties_typeProperties_baseUrl": {
+			"value": "https://kv-berry-proj.vault.azure.net/"
+		},
+		"LS_ADV_DB_properties_typeProperties_server": {
+			"value": "DESKTOP-U2HEBMT"
+		},
+		"LS_ADV_DB_properties_typeProperties_database": {
+			"value": "AdventureWorksLT2022"
+		},
+		"LS_ADV_DB_properties_typeProperties_userName": {
+			"value": "berrydb"
+		},
+		"LS_AZURE_DLS_properties_typeProperties_url": {
+			"value": "https://projectmigrationend.dfs.core.windows.net/"
+		},
+		"LS_DataBricks_properties_typeProperties_existingClusterId": {
+			"value": "1221-151008-ya3nuppe"
+		}
+	}
+}
