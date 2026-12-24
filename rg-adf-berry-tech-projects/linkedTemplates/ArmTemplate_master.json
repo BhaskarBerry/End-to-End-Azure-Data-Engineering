@@ -11,6 +11,10 @@
 			"type": "secureString",
 			"metadata": "Secure string for 'accountKey' of 'LS_AZURE_DLS'"
 		},
+		"LS_TEST_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_TEST'"
+		},
 		"KV_LS_properties_typeProperties_baseUrl": {
 			"type": "string",
 			"defaultValue": "https://kv-berry-proj.vault.azure.net/"
@@ -34,6 +38,10 @@
 		"LS_DataBricks_properties_typeProperties_existingClusterId": {
 			"type": "string",
 			"defaultValue": "1221-151008-ya3nuppe"
+		},
+		"LS_TEST_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://projectmigrationend.dfs.core.windows.net/"
 		},
 		"containerUri": {
 			"type": "string",
@@ -65,11 +73,17 @@
 					"LS_AZURE_DLS_accountKey": {
 						"value": "[parameters('LS_AZURE_DLS_accountKey')]"
 					},
+					"LS_TEST_accountKey": {
+						"value": "[parameters('LS_TEST_accountKey')]"
+					},
 					"KV_LS_properties_typeProperties_baseUrl": {
 						"value": "[parameters('KV_LS_properties_typeProperties_baseUrl')]"
 					},
 					"LS_AZURE_DLS_properties_typeProperties_url": {
 						"value": "[parameters('LS_AZURE_DLS_properties_typeProperties_url')]"
+					},
+					"LS_TEST_properties_typeProperties_url": {
+						"value": "[parameters('LS_TEST_properties_typeProperties_url')]"
 					},
 					"LS_ADV_DB_properties_typeProperties_server": {
 						"value": "[parameters('LS_ADV_DB_properties_typeProperties_server')]"

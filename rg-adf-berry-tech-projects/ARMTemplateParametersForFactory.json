@@ -8,6 +8,9 @@
 		"LS_AZURE_DLS_accountKey": {
 			"value": ""
 		},
+		"LS_TEST_accountKey": {
+			"value": ""
+		},
 		"KV_LS_properties_typeProperties_baseUrl": {
 			"value": "https://kv-berry-proj.vault.azure.net/"
 		},
@@ -25,6 +28,9 @@
 		},
 		"LS_DataBricks_properties_typeProperties_existingClusterId": {
 			"value": "1221-151008-ya3nuppe"
+		},
+		"LS_TEST_properties_typeProperties_url": {
+			"value": "https://projectmigrationend.dfs.core.windows.net/"
 		}
 	}
 }
